@@ -3,7 +3,7 @@
 ## Building Go
 
 The [official reference](https://go.dev/doc/install/source) contains the details to build Go executable.
-Github Action gotip-build is available using `bash` or `powershell`.
+Github Action `gotip-build` is available using `bash` or `powershell`.
 
 Versions on the `master` branch are tagged. Tip of Github Action can be used with the branch name `master`.
 To use the powershell version, version tag should be set to the branch name `master-windows`.
@@ -12,7 +12,7 @@ To use the powershell version, version tag should be set to the branch name `mas
 ## Set up Go language
 
 Go must be installed to build the language.
-Currently, tip requires [Go 1.17.13](https://github.com/golang/go/issues/44505).
+Currently, `tip` requires [Go 1.17.13](https://github.com/golang/go/issues/44505).
 Github Actions `actions/setup-go@v3` can set an appropriate version.
 For Docker, [golang container](https://hub.docker.com/_/golang) is available for Linux or Windows.
 
