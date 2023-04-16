@@ -1,19 +1,23 @@
-# Cross-compiling
+## Go variables
 
 `go_variables` allows to set `GOOS` and `GOARCH` to any pair supported by Go language.
 The complete list is provided by `go tool dist list`.
 
-If build was cross-compile local testing is skipped and [QEMU](https://www.qemu.org/) is used instead.
-QEMU is set up using the target architecture (`GOARCH`).
-Docker is used to load a relevant container.
+## Github environment variables
 
-[Alpine](https://www.alpinelinux.org/) is used for a minimal footprint.
-The container requires some set up to run all its tests.
+Cross-compiling is set during build step. 
+It is `true` when the pair `GOOS/GOARCH` differs from `GOHOSTOS/GOHOSTARCH`.
+The variable `crosscompile` is available from [Github environment](https://docs.github.com/en/actions/learn-github-actions/variables#passing-values-between-steps-and-jobs-in-a-workflow).
 
-Currently, the architecture is used to build the image name like `ppc64le/alpine` and `s390x/alpine`.
+## Testing
 
-### :warning:
+When cross-compiled, local testing is skipped and [QEMU](https://www.qemu.org/) is set up using the target architecture
+(`GOARCH`). Docker loads a relevant [alpine](https://www.alpinelinux.org/) container where cross-compiled go is installed.
 
-This method does not cope with processor variations like `arm64v8` and step will failed as docker will not find an image.
-More work is required.
+## Current limitations
 
+Currently, the architecture name from Go standard is used to build the image name like `ppc64le/alpine` and `s390x/alpine`.
+It will currently fail when image name needs some processor information (`arm64v8`).
+
+If ´CGO´ is enabled (´CGO_ENABLED=1´), gcc must be available on build container and test container when it should be the same
+version. As the alpine image is used as-is, this is currently not foreseen.
