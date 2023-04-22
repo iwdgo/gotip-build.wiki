@@ -4,7 +4,7 @@ Examples below rely on the environment variables created by `actions/gotip-build
 ## Upload native go
 
 Artifact `go` and `gofmt` (`go.exe` and `gofmt.exe`) are in `go/bin`.
-They can be made available for download by using something like:
+They can be made available for download by using something like below (`bash` format):
 
 ```
       - name: Upload native go executable
@@ -19,7 +19,7 @@ They can be made available for download by using something like:
 
 The `go/bin/GOOS_GOARCH` folder contains the cross-compiled artifacts.
 
-
+(`powershell` format)
 ```
       - name: Upload cross-compiled go executable
         uses: actions/upload-artifact@v3
