@@ -23,4 +23,6 @@ Powershell format is required like: `$CGO_ENABLED = 0; $GOROOT_FINAL = "/"`
 
 ## Testing of cross compiled language
 
-No QEMU image seems available to run a cross-compile version on windows.
+No QEMU image seems available to run a cross-compiled Go version on windows.
+
+[Github CI](https://github.com/actions/runner-images/issues/1143#issuecomment-651670345) Windows runner currently does not run Docker linux containers.
