@@ -17,6 +17,8 @@ the target architecture.
 
 ## More work
 
+As some tests are failing inside the Docker image, using [continue-on-error](https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#jobsjob_idcontinue-on-error) might help running the rest of the flow.
+
 Processor level is not taken into account which also limits use for 32-bit architectures.
 
 If ´CGO´ is enabled (´CGO_ENABLED=1´), gcc must be available on build container and test container when it should be the same
