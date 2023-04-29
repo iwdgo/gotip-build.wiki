@@ -1,11 +1,12 @@
-To recover artifacts from build, `actions/upload-artifact@v3` can be used.
-Examples below rely on the environment variables created by `actions/gotip-build`.
+Artifacts `go` and `gofmt` (`go.exe` and `gofmt.exe` on `windows`) are in `go/bin`.
+Cross-compiled commands for `GOOS/GOARCH` are in `go/bin/GOOS_GOARCH`.
+
+[`actions/upload-artifact@v3`](https://github.com/marketplace/actions/upload-a-build-artifact) can extract artifacts.
+Naming artifacts and selecting subdirectory is achieved by using environment variables `goos` and `goarch` filled by `actions/gotip-build`.
 
 ## Upload native go
 
-Artifact `go` and `gofmt` (`go.exe` and `gofmt.exe`) are in `go/bin`.
-They can be made available for download by using something like below (`bash` format):
-
+(`bash` format)
 ```
       - name: Upload native go executable
         uses: actions/upload-artifact@v3
@@ -29,4 +30,3 @@ The `go/bin/GOOS_GOARCH` folder contains the cross-compiled artifacts.
           path: .\go\bin\${{ env.goos }}_${{ env.goarch }}
 
 ```
-
