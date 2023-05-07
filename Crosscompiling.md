@@ -11,9 +11,9 @@ The variable `crosscompile` is available from [Github environment](https://docs.
 
 ## Testing
 
-When cross-compiled, local testing is skipped and [QEMU](https://www.qemu.org/) is set up loading only the target architecture
+When cross-compiled on `linux`, local testing is skipped and [QEMU](https://www.qemu.org/) is set up loading only the target architecture
 (`GOARCH`). Docker loads a relevant [alpine](https://www.alpinelinux.org/) container which is set up to run Go tests in
-the target architecture.
+the target architecture, see [`go_arch: [amd64, arm64, riscv64, s390x, ppc64le]`](https://github.com/iwdgo/gotip-build/blob/master/.github/workflows/linux_test.yml#L13)
 
 ## More work
 
