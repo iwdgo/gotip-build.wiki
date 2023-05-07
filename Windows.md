@@ -10,7 +10,7 @@ One of them can be used to skip setup of Go like below:
 
 ```
   - name: Build go from tip
-    uses: iwdgo/gotip-build@windows-install-qemu
+    uses: iwdgo/gotip-build@master-windows
     id: gotip
     with:
       go_variables: $CGO_ENABLED = 0; $GOROOT_FINAL = "/"; $GOARCH="arm64"; $GOROOT_BOOTSTRAP="C:\hostedtoolcache\windows\go\1.18.10\x64\"
