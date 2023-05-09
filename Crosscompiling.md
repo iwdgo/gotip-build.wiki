@@ -13,13 +13,12 @@ The variable `crosscompile` is available from [Github environment](https://docs.
 
 When cross-compiled on `linux`, local testing is skipped and [QEMU](https://www.qemu.org/) is set up loading only the target architecture
 (`GOARCH`). Docker loads a relevant [alpine](https://www.alpinelinux.org/) container which is set up to run Go tests in
-the target architecture, see [`go_arch: [amd64, arm64, riscv64, s390x, ppc64le]`](https://github.com/iwdgo/gotip-build/blob/master/.github/workflows/linux_test.yml#L13)
+the target architecture, see [`go_arch: [amd64, arm64, riscv64, s390x, ppc64le]`](https://github.com/iwdgo/gotip-build/blob/master/.github/workflows/linux_test.yml#L13) and
+[`go_arm: [6,7]`](https://github.com/iwdgo/gotip-build/blob/master/.github/workflows/linux_arm.yml#L14)
 
 ## More work
 
 As some tests are failing inside the Docker image, using [continue-on-error](https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#jobsjob_idcontinue-on-error) might help running the rest of the flow.
-
-Processor level is not taken into account which also limits use for 32-bit architectures.
 
 If ´CGO´ is enabled (´CGO_ENABLED=1´), gcc must be available on build container and test container when it should be the same
 version. As the alpine image is used as-is, this is currently not foreseen.
