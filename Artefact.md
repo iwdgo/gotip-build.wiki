@@ -6,8 +6,7 @@ Naming artifacts and selecting subdirectory is achieved by using environment var
 
 ## Upload native go
 
-(`bash` format)
-```
+```bash
       - name: Upload native go executable
         uses: actions/upload-artifact@v3
         if: ${{ env.crosscompile == 'false' }}
@@ -20,13 +19,11 @@ Naming artifacts and selecting subdirectory is achieved by using environment var
 
 The `go/bin/GOOS_GOARCH` folder contains the cross-compiled artifacts.
 
-(`powershell` format)
-```
+```powershell
       - name: Upload cross-compiled go executable
         uses: actions/upload-artifact@v3
         if: ${{ env.crosscompile == 'true' }}
         with:
           name: gotip-${{ env.goos }}-${{ env.goarch }}
           path: .\go\bin\${{ env.goos }}_${{ env.goarch }}
-
 ```

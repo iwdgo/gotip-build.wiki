@@ -1,17 +1,13 @@
 # Build Go from source
 
-## Building Go
-
-The [official reference](https://go.dev/doc/install/source) contains the details to build Go executable.
-Github Action `gotip-build` is available using `bash` or `powershell`.
-
-Versions on the `master` branch are tagged but tip can be used by using the branch name `master`.
+This Github Action purpose is to automated build and test of Go for various platforms using Github CI.
 
 ## Set up Go language
 
-Go must be installed to build the language.
+Compiling Go language requires a base version.
 Currently, `tip` requires [Go 1.17.13](https://github.com/golang/go/issues/44505).
 Github Actions `actions/setup-go@v4` can set an appropriate version.
+The [official reference](https://go.dev/doc/install/source) has the details of the required configuration.
 
 ## Environment variables
 
@@ -28,11 +24,11 @@ If no patch file is found, the step is skipped with a relevant message.
 
 ## Testing of build version
 
-Variable `test_build` can be set to `false` to skip tests. Otherwise, the `run.*` file is launched on the current container.
+Variable `test_build` can be set to `false` to skip tests. Otherwise, the `run.[bash|bat]` file is launched on the current container.
 [Github](https://docs.github.com/en/actions/using-github-hosted-runners/about-github-hosted-runners) is running natively [ADM64 architecture](https://en.wikipedia.org/wiki/X86-64).
 
 When [cross-compiling](https://github.com/iwdgo/gotip-build/wiki/crosscompiling), the native version testing is skipped.
-If needed, a separate step can be defined to run the test. Testing the cross-compiled build requires executed as feasible.
+Cross-compiled build is tested using [Docker](https://www.docker.com/) for a subset of architectures.
 
 ## How to start
 
@@ -47,6 +43,10 @@ Usage with `bash` is like:
         test_build: true
 ```
 
-See [workflows directory](https://github.com/iwdgo/gotip-build/tree/master/.github/workflows) for examples.
+The [workflows directory](https://github.com/iwdgo/gotip-build/tree/master/.github/workflows) contain tests which can be a good start.
 
-The [Windows]((https://github.com/iwdgo/gotip-build/wiki/windows) page has details for powershell.
+## Versions
+
+Github Action `gotip-build` is available using `bash` or `powershell` on [windows](https://github.com/iwdgo/gotip-build/wiki/windows).
+
+Versions on the `master` branch are tagged but tip can be used by using the branch name `master`.
