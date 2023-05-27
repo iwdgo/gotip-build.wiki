@@ -1,0 +1,37 @@
+
+When checked, os/architecture pair is run with some tests.
+
+- [ ] aix/ppc64
+- [ ] android
+- darwin
+    - [![macos](https://github.com/iwdgo/gotip-build/actions/workflows/macos_test.yml/badge.svg)](https://github.com/iwdgo/gotip-build/actions/workflows/macos_test.yml)
+    - [ ] arm64
+- [ ] dragonfly
+- [ ] freebsd (multiple architectures)
+- [ ] illumos/amd64
+- [ ] ios
+- [![js_wasm](https://github.com/iwdgo/gotip-build/actions/workflows/js_wasm.yml/badge.svg)](https://github.com/iwdgo/gotip-build/actions/workflows/js_wasm.yml)
+- [![linux](https://github.com/iwdgo/gotip-build/actions/workflows/linux_test.yml/badge.svg)](https://github.com/iwdgo/gotip-build/actions/workflows/linux_test.yml)  
+    - [x] 386
+    - [x] amd64
+    - [![arm](https://github.com/iwdgo/gotip-build/actions/workflows/linux_arm.yml/badge.svg)](https://github.com/iwdgo/gotip-build/actions/workflows/linux_arm.yml)  
+    - [x] arm64
+    - [ ] loong64
+    - [ ] mips
+    - [ ] mips64
+    - [ ] mips64le
+    - [ ] mipsle
+    - [ ] ppc64
+    - [x] ppc64le
+    - [x] riscv64
+    - [x] s390x
+- [ ] netbsd (multiple architectures)
+- [ ] openbsd (multiple architectures)
+- [ ] plan9 (multiple architectures)
+- [ ] solaris/amd64
+- [![wasip1_wasm](https://github.com/iwdgo/gotip-build/actions/workflows/wasip1_wasm.yml/badge.svg)](https://github.com/iwdgo/gotip-build/actions/workflows/wasip1_wasm.yml)  
+- windows
+    - [ ] 386
+    - [![windows](https://github.com/iwdgo/gotip-build/actions/workflows/windows_test.yml/badge.svg)](https://github.com/iwdgo/gotip-build/actions/workflows/windows_test.yml?branch=master-windows)  
+    - [ ] arm
+    - [ ] arm64

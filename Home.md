@@ -14,6 +14,7 @@ The [official reference](https://go.dev/doc/install/source) has the details of t
 [Variables](https://go.dev/doc/install/source#environment]) can configure the build of the Go installation.
 `go_variables` can hold the values in the usual `bash` format: `CGO_ENABLED=0; GOROOT_FINAL="/"`
 `GOROOT_BOOTSTRAP` will default to the value of `go env GOROOT` unless set otherwise.
+`GOROOT_FINAL` will default to the value of `go env GOROOT` when testing is native, otherwise `/tmp/go` is set.
 
 ## Patches
 
@@ -28,18 +29,20 @@ Variable `test_build` can be set to `false` to skip tests. Otherwise, the `run.[
 [Github](https://docs.github.com/en/actions/using-github-hosted-runners/about-github-hosted-runners) is running natively [ADM64 architecture](https://en.wikipedia.org/wiki/X86-64).
 
 When [cross-compiling](https://github.com/iwdgo/gotip-build/wiki/crosscompiling), the native version testing is skipped.
-Cross-compiled build is tested using [Docker](https://www.docker.com/) for a subset of architectures.
+Cross-compiled build is using [Docker](https://www.docker.com/) for a subset of architectures as feasible.
+
+The list of [tested pairs of os and architectures](https://github.com/iwdgo/gotip-build/wiki/overview) shows some results.  
 
 ## How to start
 
-Usage with `bash` is like:
+Usage with `bash` using the tip of master branch is like:
 
 ```
     - name: Build Go from source
-      uses: iwdgo/gotip-build@v0.4.0
+      uses: iwdgo/gotip-build@master
       id: gotip
       with:
-        go_variables: GOROOT_FINAL=/ CGO_ENABLED=0
+        go_variables: CGO_ENABLED=0
         test_build: true
 ```
 
