@@ -19,7 +19,7 @@ When checked, os/architecture pair is run with some tests.
     - [ ] loong64
     - [ ] mips
     - [ ] mips64
-    - [ ] mips64le
+    - [x] mips64le
     - [ ] mipsle
     - [ ] ppc64
     - [x] ppc64le

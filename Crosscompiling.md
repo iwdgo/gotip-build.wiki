@@ -3,23 +3,24 @@
 `go_variables` allows to set `GOOS` and `GOARCH` to any pair supported by Go language.
 The complete list is provided by `go tool dist list`.
 
-## Github environment variables
+## Environment variables
 
 Environment variable `crosscompile` is set during build step. 
 It is `true` when the pair `GOOS/GOARCH` differs from `GOHOSTOS/GOHOSTARCH`.
-The variable `crosscompile` is available from [Github environment](https://docs.github.com/en/actions/learn-github-actions/variables#passing-values-between-steps-and-jobs-in-a-workflow).
+Variable `usebash` is set to true when the word `alpine` is not found in the image name. 
+Variables `crosscompile` and `usebash` are available from [Github environment](https://docs.github.com/en/actions/learn-github-actions/variables#passing-values-between-steps-and-jobs-in-a-workflow).
 
 ## Testing using Docker
 
 When cross-compiled on `linux`, local testing is skipped and [QEMU](https://www.qemu.org/) is set up loading only the target architecture
 (`GOARCH`). Docker loads a relevant [alpine](https://www.alpinelinux.org/) container which is set up to run Go tests in
-the target architecture, see [`go_arch: [amd64, arm64, riscv64, s390x, ppc64le]`](https://github.com/iwdgo/gotip-build/blob/master/.github/workflows/linux_test.yml#L13) and
-[`go_arm: [6,7]`](https://github.com/iwdgo/gotip-build/blob/master/.github/workflows/linux_arm.yml#L14)
+the target architecture, see [`go_arch: [amd64, arm64, mips64le, ppc64le, riscv64, s390x]`](https://github.com/iwdgo/gotip-build/blob/master/.github/workflows/linux_test.yml#L14) and
+[`go_arm: [5, 6, 7]`](https://github.com/iwdgo/gotip-build/blob/master/.github/workflows/linux_arm.yml#L16)
 
 ## Testing wasm
 
 Running all tests for wasm is currently not [feasible](https://github.com/golang/go/issues/48572).
-The existing tests are limited to run some go commands.
+Only a smoke test is performed.
 
 ## Good to know
 
