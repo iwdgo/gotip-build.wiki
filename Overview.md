@@ -1,5 +1,5 @@
 
-When checked, os/architecture pair is run with some tests.
+os/architecture pairs as listed by `go tool dist list` are checked when a test of the build exists.  
 
 - [ ] aix/ppc64
 - [ ] android
@@ -10,7 +10,7 @@ When checked, os/architecture pair is run with some tests.
 - [ ] freebsd (multiple architectures)
 - [ ] illumos/amd64
 - [ ] ios
-- [![js_wasm](https://github.com/iwdgo/gotip-build/actions/workflows/js_wasm.yml/badge.svg)](https://github.com/iwdgo/gotip-build/actions/workflows/js_wasm.yml)
+- [![js_wasm](https://github.com/iwdgo/gotip-build/actions/workflows/js_wasm.yml/badge.svg)](https://github.com/iwdgo/gotip-build/actions/workflows/js_wasm.yml)   
 - [![linux](https://github.com/iwdgo/gotip-build/actions/workflows/linux_test.yml/badge.svg)](https://github.com/iwdgo/gotip-build/actions/workflows/linux_test.yml)  
     - [x] 386
     - [x] amd64
@@ -30,6 +30,10 @@ When checked, os/architecture pair is run with some tests.
 - [ ] plan9 (multiple architectures)
 - [ ] solaris/amd64
 - [![wasip1_wasm](https://github.com/iwdgo/gotip-build/actions/workflows/wasip1_wasm.yml/badge.svg)](https://github.com/iwdgo/gotip-build/actions/workflows/wasip1_wasm.yml)  
+  - [x] wasmtime
+  - [x] wazero
+  - [x] wasmedge
+  - [ ] wasmer
 - windows
     - [ ] 386
     - [![windows](https://github.com/iwdgo/gotip-build/actions/workflows/windows_test.yml/badge.svg)](https://github.com/iwdgo/gotip-build/actions/workflows/windows_test.yml?branch=master-windows)  

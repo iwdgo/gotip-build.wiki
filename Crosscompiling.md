@@ -1,7 +1,7 @@
 ## Go variables
 
-`go_variables` allows to set `GOOS` and `GOARCH` to any pair supported by Go language.
-The complete list is provided by `go tool dist list`.
+`go_variables` allows to set `GOOS` and `GOARCH` to any pair supported by Go language.  
+The complete list is provided by `go tool dist list`.  
 
 ## Environment variables
 
@@ -19,12 +19,12 @@ the target architecture, see [`go_arch: [amd64, arm64, mips64le, ppc64le, riscv6
 
 ## Testing wasm
 
-Running all tests for wasm is currently not [feasible](https://github.com/golang/go/issues/48572).
+Running all tests for wasm is currently stuck on [feasible](https://github.com/golang/go/issues/48572).  
 Only a smoke test is performed.
 
 ## Good to know
 
-As some tests are failing inside the Docker image, using [continue-on-error](https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#jobsjob_idcontinue-on-error) might help running the rest of the flow.
+As some tests are failing inside the Docker image, using [continue-on-error](https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#jobsjob_idcontinue-on-error) might help running the rest of the flow.  
 
 If ´CGO´ is enabled (´CGO_ENABLED=1´), gcc must be available on build container and test container when it should be the same
-version. As the alpine image is used as-is, current test step might fail.
+version. As the alpine image is used as-is, current test step might fail.  
