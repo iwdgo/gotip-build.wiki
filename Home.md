@@ -19,7 +19,7 @@ The [workflows directory](https://github.com/iwdgo/gotip-build/tree/master/.gith
 ## Set up Go language
 
 Compiling Go language requires a base version.  
-Currently, `tip` requires [Go 1.17.13](https://github.com/golang/go/issues/44505).  
+Currently, `tip` requires [Go 1.20](https://github.com/golang/go/issues/54265).  
 Github Actions `actions/setup-go@v4` can set an appropriate version.  
 The [official reference](https://go.dev/doc/install/source) has the details of the required configuration.  
 
