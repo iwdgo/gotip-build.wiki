@@ -18,17 +18,18 @@ The [workflows directory](https://github.com/iwdgo/gotip-build/tree/master/.gith
 
 ## Set up Go language
 
-Compiling Go language requires a base version.  
-Currently, `tip` requires [Go 1.20](https://github.com/golang/go/issues/54265).  
-Github Actions `actions/setup-go@v4` can set an appropriate version.  
+Compiling Go language requires a base version. 
+The use of generics requires [Go 1.20](https://go.dev/issue/54265) or later.  
+`tip` will use [Go 1.22](https://go.dev/issue/64751).  
+Github Actions `actions/setup-go@v5` can set an appropriate version.  
 The [official reference](https://go.dev/doc/install/source) has the details of the required configuration.  
 
 ## Environment variables
 
 [Variables](https://go.dev/doc/install/source#environment]) can configure the build of the Go installation.  
-`go_variables` can hold the values in the usual `bash` format: `CGO_ENABLED=0; GOROOT_FINAL="/"`  
-`GOROOT_BOOTSTRAP` will default to the value of `go env GOROOT` unless set otherwise.  
-`GOROOT_FINAL` will default to the value of `go env GOROOT` when testing is native, otherwise `/tmp/go` is set.  
+`go_variables` can hold the values in the usual `bash` format: `CGO_ENABLED=0; GOTELEMETRY="off"`  
+`GOROOT_BOOTSTRAP` will default to the value of `go env GOROOT`.  
+For testing GOROOT is set to `/tmp/go`.  
 
 ## Patch
 
@@ -51,4 +52,4 @@ The list of [tested pairs of os and architectures](https://github.com/iwdgo/goti
 
 Github Action `gotip-build` is available using `bash` or `powershell` on [windows](https://github.com/iwdgo/gotip-build/wiki/windows).  
 
-Versions on the `master` branch are tagged but tip can be used by using the branch name `master`.  
+Versions on the `master` branch are tagged but tip can be selected using the branch name `master`.  
