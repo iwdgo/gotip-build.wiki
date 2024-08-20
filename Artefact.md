@@ -12,7 +12,7 @@ Naming artifacts and selecting subdirectory is achieved by using environment var
         if: ${{ env.crosscompile == 'false' }}
         with:
           name: gotip-${{ env.goos }}-${{ env.goarch }}
-          path: ./go/bin
+          path: ./go
 ```
 
 ## Upload cross-compile go
@@ -25,5 +25,5 @@ The `go/bin/GOOS_GOARCH` folder contains the cross-compiled artifacts.
         if: ${{ env.crosscompile == 'true' }}
         with:
           name: gotip-${{ env.goos }}-${{ env.goarch }}
-          path: .\go\bin\${{ env.goos }}_${{ env.goarch }}
+          path: .\go\${{ env.goos }}_${{ env.goarch }}
 ```
