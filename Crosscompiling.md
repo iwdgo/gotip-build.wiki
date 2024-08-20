@@ -19,12 +19,14 @@ the target architecture, see [`go_arch: [amd64, arm64, mips64le, ppc64le, riscv6
 
 ## Testing wasm
 
-Running all tests for wasm is currently stuck on [feasible](https://github.com/golang/go/issues/48572).  
+Running all tests for wasm is currently stuck on [issue](https://go.dev/issue/48572).  
 Only a smoke test is performed.
 
 ## Good to know
 
-As some tests are failing inside the Docker image, using [continue-on-error](https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#jobsjob_idcontinue-on-error) might help running the rest of the flow.  
+Tests are executed for many architectures and logs are available in `Actions` tab of Github.
+A reduced set of tests is failing on some architectures.
+If a problem, using [continue-on-error](https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#jobsjob_idcontinue-on-error) might help running the flow where `gotip-build` action is used.  
 
 If ´CGO´ is enabled (´CGO_ENABLED=1´), gcc must be available on build container and test container when it should be the same
-version. As the alpine image is used as-is, current test step might fail.  
+version. As the alpine image is used as-is, the available test step might fail.  
