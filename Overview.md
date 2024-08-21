@@ -4,8 +4,8 @@ os/architecture pairs as listed by `go tool dist list` are checked when a test o
 - [ ] aix/ppc64
 - [ ] android
 - darwin
-    - [![macos](https://github.com/iwdgo/gotip-build/actions/workflows/macos_test.yml/badge.svg)](https://github.com/iwdgo/gotip-build/actions/workflows/macos_test.yml)
-    - [ ] arm64
+    - [![macos amd64](https://github.com/iwdgo/gotip-build/actions/workflows/macos_amd64.yml/badge.svg)](https://github.com/iwdgo/gotip-build/actions/workflows/macos_amd64.yml)
+    - [![macos arm64](https://github.com/iwdgo/gotip-build/actions/workflows/macos_test.yml/badge.svg)](https://github.com/iwdgo/gotip-build/actions/workflows/macos_test.yml)
 - [ ] dragonfly
 - [ ] freebsd (multiple architectures)
 - [ ] illumos/amd64
