@@ -10,7 +10,7 @@ Usage with `bash` using the tip of master branch is like:
       uses: iwdgo/gotip-build@master
       id: gotip
       with:
-        go_variables: CGO_ENABLED=0
+        go_variables: CGO_ENABLED=1
         test_build: true
 ```
 
