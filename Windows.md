@@ -5,16 +5,16 @@ It will always load the last commit of the branch.
 
 ## Set up Go language
 
-On Github-CI, the last three versions of Go are [cached](https://github.com/actions/runner-images/blob/main/images/win/Windows2022-Readme.md).
+On Github-CI, the last three versions of Go are [cached](https://github.com/actions/runner-images/tree/main/images/windows).
 One of them can be used to skip setup of Go like below.
-Notice the powershell format for variables. 
+Notice the powershell format required for environment variables. 
 
 ```powershell
   - name: Build go from tip
     uses: iwdgo/gotip-build@master-windows
     id: gotip
     with:
-      go_variables: $CGO_ENABLED = 0; $GOROOT_FINAL = "/"; $GOARCH="arm64"; $GOROOT_BOOTSTRAP="C:\hostedtoolcache\windows\go\1.18.10\x64\"
+      go_variables: $Env:GOARCH="arm64"; $Env:GOROOT_BOOTSTRAP="C:\hostedtoolcache\windows\go\1.22.8\x64\"
 
 ```
 

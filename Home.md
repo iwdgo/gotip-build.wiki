@@ -27,7 +27,7 @@ The [official reference](https://go.dev/doc/install/source) has the details of t
 ## Environment variables
 
 [Variables](https://go.dev/doc/install/source#environment]) can configure the build of the Go installation.  
-`go_variables` can hold the values in the usual `bash` format: `CGO_ENABLED=0; GOTELEMETRY="off"`  
+`go_variables` can hold the values in the usual `bash` format: `CGO_ENABLED=1; GOPATH="/my-go-path"`  
 `GOROOT_BOOTSTRAP` will default to the value of `go env GOROOT`.  
 For testing GOROOT is set to `/tmp/go`.  
 

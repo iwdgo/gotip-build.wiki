@@ -25,6 +25,7 @@ os/architecture pairs as listed by `go tool dist list` are checked when a test o
     - [x] ppc64le
     - [x] riscv64
     - [x] s390x
+- [![linux](https://github.com/iwdgo/gotip-build/actions/workflows/linux_long_test.yml/badge.svg)](https://github.com/iwdgo/gotip-build/actions/workflows/linux_long_test.yml)
 - [ ] netbsd (multiple architectures)
 - [ ] openbsd (multiple architectures)
 - [ ] plan9 (multiple architectures)
@@ -36,6 +37,7 @@ os/architecture pairs as listed by `go tool dist list` are checked when a test o
   - [ ] wasmer
 - windows
     - [ ] 386
-    - [![windows](https://github.com/iwdgo/gotip-build/actions/workflows/windows_test.yml/badge.svg)](https://github.com/iwdgo/gotip-build/actions/workflows/windows_test.yml?branch=master-windows)  
+    - [![windows short](https://github.com/iwdgo/gotip-build/actions/workflows/windows_test.yml/badge.svg)](https://github.com/iwdgo/gotip-build/actions/workflows/windows_test.yml?branch=master-windows)  
+    - [![windows long](https://github.com/iwdgo/gotip-build/actions/workflows/windows_long_test.yml/badge.svg)](https://github.com/iwdgo/gotip-build/actions/workflows/windows_long_test.yml?branch=master-windows)
     - [ ] arm
     - [ ] arm64
