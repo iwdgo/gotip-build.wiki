@@ -1,5 +1,7 @@
 
-os/architecture pairs as listed by `go tool dist list` are checked when a test of the build exists.  
+os/architecture pairs as listed by `go tool dist list` are checked when a test of the build exists.
+Github provides one tag for each workflow which sometimes run multiple architectures.
+Ticked lines indicate that architecture is tested. No detailed reporting is shown.
 
 - [ ] aix/ppc64
 - [ ] android
