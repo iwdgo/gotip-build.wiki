@@ -20,7 +20,7 @@ The [workflows directory](https://github.com/iwdgo/gotip-build/tree/master/.gith
 
 Compiling Go language requires a base version. 
 The use of generics requires [Go 1.20](https://go.dev/issue/54265) or later.  
-`tip` will use [Go 1.22](https://go.dev/issue/64751).  
+`tip` is expected to build using the documented [version](https://go.dev/doc/install/source#go14).  
 Github Actions `actions/setup-go@v5` can set an appropriate version.  
 The [official reference](https://go.dev/doc/install/source) has the details of the required configuration.  
 
